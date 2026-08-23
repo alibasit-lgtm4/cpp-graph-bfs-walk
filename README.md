@@ -7,3 +7,6 @@ Compile: `g++ src/bfs.cpp -o bfs`
 
 ---
 *Released under the MIT License by Sassywow.*
+
+---
+*Released under the MIT License by alibasit-lgtm4.*
